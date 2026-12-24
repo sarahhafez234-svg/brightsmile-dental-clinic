@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | BrightSmile Dental Clinic</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">BrightSmile</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="appointment.html">Appointment</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="btn btn-ghost" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Book an Appointment</h1>
+    <p class="lead">Choose your preferred doctor, service, and time slot.</p>
+
+    <form id="appointmentForm" class="form-card" novalidate>
+      <div class="form-group">
+        <label for="patientName">Full Name</label>
+        <input id="patientName" name="patientName" type="text" required placeholder="e.g. Sara Amr" />
+      </div>
+
+      <div class="form-group">
+        <label for="patientPhone">Phone Number</label>
+        <input id="patientPhone" name="patientPhone" type="tel" required placeholder="e.g. +20 100 000 0000" />
+      </div>
+
+      <div class="form-group">
+        <label for="doctorSelect">Doctor</label>
+        <select id="doctorSelect" name="doctor">
+          <option value="Any Available Doctor">Any Available Doctor</option>
+          <option value="Dr. Ahmed Hassan">Dr. Ahmed Hassan</option>
+          <option value="Dr. Mohamed Ali">Dr. Mohamed Ali</option>
+          <option value="Dr. Mona Hassan">Dr. Mona Hassan</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="serviceSelect">Service</label>
+        <select id="serviceSelect" name="service">
+          <option value="Checkup & Cleaning">Preventive Checkups &amp; Cleaning</option>
+          <option value="Cosmetic Dentistry">Cosmetic Dentistry &amp; Whitening</option>
+          <option value="Orthodontics">Orthodontics &amp; Aligners</option>
+          <option value="Root Canal">Root Canal Therapy</option>
+          <option value="Implants & Crowns">Dental Implants &amp; Crowns</option>
+          <option value="Emergency Care">Emergency Dental Care</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="appointmentDate">Preferred Date</label>
+        <input id="appointmentDate" name="date" type="date" required />
+      </div>
+
+      <button class="btn" type="submit">Confirm Request</button>
+      <div id="appointmentStatus" class="status-msg" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>BrightSmile Dental Clinic — Sara Amr</p>
+      <p><a href="contact.html">Contact &amp; Hours</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

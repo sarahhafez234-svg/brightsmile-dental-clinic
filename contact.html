@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | BrightSmile Dental Clinic</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">BrightSmile</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a href="appointment.html">Appointment</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <button id="themeToggle" class="btn btn-ghost" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Contact &amp; Hours</h1>
+    <p class="lead">Reach out for questions, directions, or urgent dental support.</p>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Clinic Information</h2>
+        <p><strong>Address:</strong> El Raml, Alexandria, Egypt</p>
+        <p><strong>Phone:</strong> +20 3 000 0000</p>
+        <p><strong>Email:</strong> care@brightsmile-clinic.example</p>
+        <p><strong>Hours:</strong> Sat–Thu, 10:00 AM – 9:00 PM</p>
+      </section>
+
+      <form id="contactForm" class="form-card" novalidate>
+        <div class="form-group">
+          <label for="contactName">Your Name</label>
+          <input id="contactName" name="name" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input id="contactEmail" name="email" type="email" required />
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="4" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+        <div id="contactStatus" class="status-msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>BrightSmile Dental Clinic — Sara Amr</p>
+      <p><a href="appointment.html">Book an Appointment</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
